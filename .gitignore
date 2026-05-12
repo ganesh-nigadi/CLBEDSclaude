@@ -1,0 +1,59 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+env/
+venv/
+.venv/
+ENV/
+pip-wheel-metadata/
+
+# ── Environment / Secrets ─────────────────────────────────────
+.env
+.env.local
+.env.*.local
+# Keep .env.example (template for others)
+!.env.example
+
+# ── ML Models (generated — run train_fusion_model.py) ─────────
+ml_models/*.pkl
+ml_models/cache/
+ml_models/datasets/*.csv
+
+# ── Node / Frontend ───────────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/node_modules/
+.npm
+
+# ── Database setup flag ───────────────────────────────────────
+.db_setup_done
+
+# ── IDE / OS ──────────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Pytest / coverage ─────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Docker volumes (local only) ───────────────────────────────
+postgres_data/
+redis_data/
